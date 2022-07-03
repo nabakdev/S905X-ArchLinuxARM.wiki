@@ -1,3 +1,10 @@
+### initialize the pacman keyring and populate the Arch Linux ARM [package signing](https://archlinuxarm.org/about/package-signing) keys:
+
+```
+pacman-key --init
+pacman-key --populate archlinuxarm
+```
+
 ### Update the system clock
 
 ```
